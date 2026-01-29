@@ -31,7 +31,7 @@ def send_sms(data: Alert):
                 f"⚠ {data.disease} Alert in {data.district}. Recent100 cases reported. "
                 f"Symptoms: High fever, joint pain, rashes. "
                 f"Precautions: Avoid mosquito bites, keep surroundings clean. "
-                f"Hospital: GH Madurai: 0452-123456. "
+                f"Hospital: GH Madurai: "
                 f"From Smart Vision."
             ),
             "language": "english",
