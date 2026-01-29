@@ -20,8 +20,8 @@ class Alert(BaseModel):
 
 logging.basicConfig(filename="sms_alerts.log", level=logging.INFO)
 
-FAST2SMS_API_KEY = "25FeuEBMUaB1poFnz6P1T9F7lK5mtxxzKrBq3l7Tdn12vYDT1nOtKZWoUssi"
-FAST2SMS_URL = "https://www.fast2sms.com/dev/bulkV2" #apiurl
+FAST2SMS_API_KEY = ""
+FAST2SMS_URL = "" #apiurl
 
 @app.post("/send-alert")
 def send_sms(data: Alert):
@@ -37,7 +37,7 @@ def send_sms(data: Alert):
             "language": "english",
             "flash": 0,
             "schedule_time":  "",
-            "numbers": "919345862155"
+            "numbers": "91"
         }
 
         headers = {
